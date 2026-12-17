@@ -1,0 +1,30 @@
+=================================================================================
+             SEGROBIN WASTE CLASSIFICATION RESEARCH REPORT                       
+=================================================================================
+
+Model Architecture:       MOBILENET_V3_LARGE
+Target Hardware:          Raspberry Pi Edge Device (ARM NEON optimized)
+Loss Formulation:         WEIGHTED_CE (Smoothing=0.75)
+Total Epochs Run:         17 (Best Epoch: 13)
+Overall Test Accuracy:    98.10%
+Overall Test Macro F1:    0.9635
+
+---------------------------------------------------------------------------------
+                       PER-CLASS PERFORMANCE BREAKDOWN                           
+---------------------------------------------------------------------------------
+Class           | Precision  | Recall     | F1-Score   | Support 
+---------------------------------------------------------------------------------
+Hazardous       |    94.41% |    90.00% |    92.15% |      150
+Organic         |    98.79% |    98.87% |    98.83% |     1239
+Recyclable      |    97.84% |    98.31% |    98.07% |     1243
+---------------------------------------------------------------------------------
+Macro Average   |    97.01% |    95.73% |    96.35% |     2632
+Weighted Avg    |    98.09% |    98.10% |    98.09% |     2632
+=================================================================================
+
+Confusion Matrix:
+[[ 135,    0,   15],
+ [   2, 1225,   12],
+ [   6,   15, 1222]]
+
+Classes order: hazardous, organic, recyclable

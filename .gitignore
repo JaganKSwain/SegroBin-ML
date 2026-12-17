@@ -1,0 +1,32 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Dataset (large local images)
+Dataset/
+
+# Training checkpoints (keep exported ONNX and research plots/metrics)
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*_int8.onnx
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE / Editor settings
+.vscode/
+.idea/
